@@ -1,0 +1,15 @@
+[
+    {
+        "UpdateStageName": "Download Lavalink.jar",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "GithubRelease",
+        "UpdateSourceArgs": "lavalink-devs/Lavalink",
+        "UpdateSourceData": "Lavalink.jar"
+    },
+    {
+        "UpdateStageName": "Seed application.yml (first run only)",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/opt/eternal-chaos/seed-lavalink.sh"
+    }
+]

@@ -1,0 +1,12 @@
+[
+    {
+        "Protocol": "TCP",
+        "Port": 2333,
+        "Offset": 0,
+        "Range": 1,
+        "Ref": "ApplicationPort1",
+        "Name": "Lavalink API (internal only - bound to 127.0.0.1)",
+        "Description": "Never exposed externally - only Vocard instances on this same host connect to it.",
+        "ChildPorts": null
+    }
+]

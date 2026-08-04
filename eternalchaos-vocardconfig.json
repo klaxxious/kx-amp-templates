@@ -1,0 +1,92 @@
+[
+  {
+    "DisplayName": "Bot Token",
+    "Description": "This bot's token, from the Bot tab of its application at https://discord.com/developers/applications. Treat this like a password.",
+    "FieldName": "BotToken",
+    "Category": "Discord",
+    "InputType": "password",
+    "ParamFieldName": "token",
+    "Required": true,
+    "DefaultValue": ""
+  },
+  {
+    "DisplayName": "Client / Application ID",
+    "Description": "The Application ID shown in the General Information tab of this bot's Discord application.",
+    "FieldName": "ClientID",
+    "Category": "Discord",
+    "InputType": "text",
+    "ParamFieldName": "client_id",
+    "Required": true,
+    "DefaultValue": ""
+  },
+  {
+    "DisplayName": "Command Prefix",
+    "Description": "Prefix for legacy text commands. Slash commands work regardless of this setting.",
+    "FieldName": "Prefix",
+    "Category": "Discord",
+    "InputType": "text",
+    "ParamFieldName": "prefix",
+    "Required": false,
+    "DefaultValue": "?"
+  },
+  {
+    "DisplayName": "Lavalink Host",
+    "Description": "127.0.0.1 as long as this bot and the Eternal Chaos Lavalink Node instance both run natively (not in Docker) on the same physical server, which is how this template is set up.",
+    "FieldName": "LavalinkHost",
+    "Category": "Lavalink",
+    "InputType": "text",
+    "ParamFieldName": "nodes.DEFAULT.host",
+    "Required": true,
+    "DefaultValue": "127.0.0.1"
+  },
+  {
+    "DisplayName": "Lavalink Port",
+    "FieldName": "LavalinkPort",
+    "Category": "Lavalink",
+    "InputType": "number",
+    "ParamFieldName": "nodes.DEFAULT.port",
+    "Required": true,
+    "DefaultValue": "2333"
+  },
+  {
+    "DisplayName": "Lavalink Password",
+    "Description": "Must exactly match the password set in the Lavalink Node instance's application.yml.",
+    "FieldName": "LavalinkPassword",
+    "Category": "Lavalink",
+    "InputType": "password",
+    "ParamFieldName": "nodes.DEFAULT.password",
+    "Required": true,
+    "DefaultValue": "eternalchaos-change-this-password"
+  },
+  {
+    "DisplayName": "MongoDB Connection URL",
+    "Description": "Every bot needs a database. Multiple bots can safely share one MongoDB server as long as each uses a different database name below.",
+    "FieldName": "MongoDBURL",
+    "Category": "Database",
+    "InputType": "text",
+    "ParamFieldName": "mongodb_url",
+    "Required": true,
+    "DefaultValue": "mongodb://localhost:27017"
+  },
+  {
+    "DisplayName": "MongoDB Database Name",
+    "Description": "Give each bot instance its own database name so their playlists/queues/history don't collide.",
+    "FieldName": "MongoDBName",
+    "Category": "Database",
+    "InputType": "text",
+    "ParamFieldName": "mongodb_name",
+    "Required": true,
+    "DefaultValue": "vocard"
+  },
+  {
+    "DisplayName": "Genius Lyrics Token (optional)",
+    "Description": "Optional. Only needed for Genius as a lyrics source. Get one at https://genius.com/api-clients. Leave blank to skip.",
+    "FieldName": "GeniusToken",
+    "Category": "Optional Integrations",
+    "InputType": "password",
+    "ParamFieldName": "genius_token",
+    "Required": false,
+    "SkipIfEmpty": true,
+    "DefaultValue": ""
+  }
+]

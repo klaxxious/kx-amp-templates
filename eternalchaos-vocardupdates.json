@@ -1,0 +1,25 @@
+[
+    {
+        "UpdateStageName": "Fetch Vocard source",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://github.com/ChocoMeow/Vocard/archive/refs/heads/main.zip",
+        "UnzipUpdateSource": true,
+        "OverwriteExistingFiles": true
+    },
+    {
+        "UpdateStageName": "Install Python dependencies",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "python3",
+        "UpdateSourceArgs": "-m pip install --break-system-packages -r Vocard-main/requirements.txt"
+    },
+    {
+        "UpdateStageName": "Seed settings.json (first run only)",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "CopyFilePath",
+        "UpdateSourceData": "Vocard-main/settings Example.json",
+        "UpdateSourceTarget": "settings.json",
+        "OverwriteExistingFiles": false
+    }
+]
